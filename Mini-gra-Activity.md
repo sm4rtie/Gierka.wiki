@@ -46,7 +46,7 @@ public int checkAnsw(){
 ```
 
 ## startTimer
-
+Na samym końcu klasy znajduje się funkcja startTimer odpowiedzialna za obsługę licznika czasowego. Gracz na początku dostaje 5 sekund na udzielenie poprawnej odpowiedzi.
 ```java
 void startTimer() {
         cTimer = new CountDownTimer(6000, 1000) {
