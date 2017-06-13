@@ -1,7 +1,7 @@
 # Randomizowanie mini gry
 Ta klasa odpowiedzialna jest losowanie assetów w każdej mini grze.
 ## generateQuestion
-Metoda generateQuestion odpowiedzialna jest losowanie assetów dla poszczególnych gier z random_characters. 
+Metoda generateQuestion odpowiedzialna jest losowanie assetów dla poszczególnych gier z random_characters. Wykorzystuje do tego specjalnie stworzoną listę, w której znajdują się poszczególne assety z odpowiednim nazewnictwem.
 
 ```java
 public String generateQuestion(){
