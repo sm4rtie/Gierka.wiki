@@ -1,5 +1,5 @@
 # Implementacja reklam
-Na samym początku trzeba zainstalować Android Settings w opcjach programu.
+Na samym początku wymagane było zainstalowanie poszczególnych opcji w Android Settings widocznych na poniższym screenie.
 
 ![](https://github.com/sm4rtie/Gierka/raw/mart/app/src/main/res/drawable/screen_wiki1.PNG "Dodawanie google play services")
 
