@@ -17,7 +17,7 @@ public String generateQuestion(){
 ```
 
 ## modifyAnsw
-Z kolei metoda modifyAnsw wykorzystuje wyrażenia regularne, czyli regexy. Wyrażenia te obsługiwane są przez dwie klasy z biblioteki standardowej, Pattern oraz Matcher. Funkcja sprawdza czy nazwy assetów zamieszczone w specjalnej liście pasuje do wzorca. 
+Z kolei metoda modifyAnsw wykorzystuje wyrażenia regularne, czyli regexy. Wyrażenia te obsługiwane są przez dwie klasy z biblioteki standardowej, Pattern oraz Matcher. Funkcja sprawdza czy nazwy assetów zamieszczone w specjalnej liście pasują do wzorca. 
 
 ```java
     public String modifyAnsw(String line){
