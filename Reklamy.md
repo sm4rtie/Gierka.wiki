@@ -2,7 +2,7 @@
 
 ![Dodawanie google play services](https://github.com/sm4rtie/Gierka/tree/mart/app/src/main/res/drawable/alfabet1_tak.png)
 
-Poniżej znajduje się zawartość pliku manifest. Kod odpowiedzialny jest za uzyskanie permission - przyzwolenia na dostęp do usług sieciowych.
+Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jest za uzyskanie permission - przyzwolenia na dostęp do usług sieciowych.
 ```
 <uses-permission android:name="android.permission.INTERNET"/>
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
