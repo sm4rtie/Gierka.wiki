@@ -20,7 +20,7 @@ Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jes
     android:theme="@android:style/Theme.Translucent"/>
 ```
 # Banner
-Wyświetlanie małego paska z reklamą.
+Czyli innymi słowy wyświetlanie małego paska z reklamą.
 ## Activity
 Activity odpowiedzialne jest za wygląd ogólny interfejsu. Zadeklarowana jest tutaj wysokość i szerokość okna, id, górny margines itp.
 ```
