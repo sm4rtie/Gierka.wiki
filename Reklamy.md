@@ -37,7 +37,7 @@ Activity odpowiedzialne jest za wygląd ogólny interfejsu. Zadeklarowana jest t
         app:layout_constraintBottom_toTopOf="@+id/gameBtn4"></com.google.android.gms.ads.AdView>
 ```
 ## Deklaracja activity w klasie
-
+Deklaracja activity służy 
 ```java
 mAdView = (AdView) findViewById(R.id.adView);
 AdRequest adRequest = new AdRequest.Builder().build();
