@@ -1,4 +1,5 @@
-# generateQuestion
+# Randomizowanie mini gry
+## generateQuestion
 czo to
 
 ```java
@@ -14,7 +15,7 @@ public String generateQuestion(){
     }
 ```
 
-# modifyAnsw
+## modifyAnsw
 czo to 
 
 ```java
