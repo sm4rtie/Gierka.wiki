@@ -14,7 +14,7 @@ AdRequest adRequest = new AdRequest.Builder().build();
 mAdView.loadAd(adRequest);
 setScreen();
 ```
-# checkAnsw
+## checkAnsw
 W funkcji checkAnsw znajduje się warunek if, którego zadaniem jest obsługa punktacji w grze. Po poprawnie rozwiązanej łamigłówce aplikacja dodaje 1 punkt to puli zsumowanych punktów. Natomiast w momencie udzielenia złej odpowiedzi gra odejmuje punkty. W kolejnym warunku if aplikacja nalicza zmienną tura. W momencie 7 krotnej nieudzielonej poprawnie odpowiedzi gra losuje kolejne activity.
 ```java
 public int checkAnsw(){
@@ -45,7 +45,7 @@ public int checkAnsw(){
     }
 ```
 
-# startTimer
+## startTimer
 
 ```java
 void startTimer() {
