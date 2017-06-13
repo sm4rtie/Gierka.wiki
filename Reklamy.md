@@ -20,7 +20,7 @@ Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jes
 ```
 # Banner
 
-### Activity
+## Activity
 
 ```
     <com.google.android.gms.ads.AdView
@@ -36,7 +36,7 @@ Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jes
         android:layout_marginBottom="8dp"
         app:layout_constraintBottom_toTopOf="@+id/gameBtn4"></com.google.android.gms.ads.AdView>
 ```
-### klasa
+## Deklaracja activity w klasie
 
 ```java
 mAdView = (AdView) findViewById(R.id.adView);
