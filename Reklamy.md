@@ -3,6 +3,8 @@ Na samym początku wymagane było zainstalowanie poszczególnych opcji w Android
 
 ![](https://github.com/sm4rtie/Gierka/raw/mart/app/src/main/res/drawable/screen_wiki1.PNG "Dodawanie google play services")
 
+![](https://github.com/sm4rtie/Gierka/raw/mart/app/src/main/res/drawable/screen_wiki2.PNG "Dodawanie bibliotek odpowiedzialnych za reklamy")
+
 Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jest za uzyskanie permission - przyzwolenia na dostęp do usług sieciowych.
 ```
 <uses-permission android:name="android.permission.INTERNET"/>
