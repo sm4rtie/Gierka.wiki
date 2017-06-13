@@ -1,4 +1,5 @@
 # Randomizowanie mini gry
+Ta klasa odpowiedzialna jest losowanie assetów w mini grze.
 ## generateQuestion
 czo to
 
