@@ -2,17 +2,17 @@
 czyli elementy jakie som
 ```java
 gameBtn4 = (Button) findViewById(R.id.gameBtn4);
-        countdownTxt = (TextView) findViewById(R.id.countdownTxt);
-        countdownTxt.setGravity(Gravity.CENTER);
-        anscheckTxt = (TextView) findViewById(R.id.anscheckTxt);
-        anscheckTxt.setGravity(Gravity.CENTER);
-        gameImage = (ImageView) findViewById(R.id.gameImg4);
-        scoreLabel = (TextView) findViewById(R.id.scoreLabel);
-        scoreLabel.setText("Score : " + point);
-        mAdView = (AdView) findViewById(R.id.adView);
-        AdRequest adRequest = new AdRequest.Builder().build();
-        mAdView.loadAd(adRequest);
-        setScreen();
+countdownTxt = (TextView) findViewById(R.id.countdownTxt);
+countdownTxt.setGravity(Gravity.CENTER);
+anscheckTxt = (TextView) findViewById(R.id.anscheckTxt);
+anscheckTxt.setGravity(Gravity.CENTER);
+gameImage = (ImageView) findViewById(R.id.gameImg4);
+scoreLabel = (TextView) findViewById(R.id.scoreLabel);
+scoreLabel.setText("Score : " + point);
+mAdView = (AdView) findViewById(R.id.adView);
+AdRequest adRequest = new AdRequest.Builder().build();
+mAdView.loadAd(adRequest);
+setScreen();
 ```
 # checkAnsw
 
