@@ -28,3 +28,21 @@ Layout bluetooth_setup określa interfejs aplikacji odpowiedzialny za ustawienia
 ```
 
 ## bluetooth_discovery activity
+Z kolei bluetooth_discovery jest odpowiedzialny za interfejs wyszukiwania oponentów. Na ekranie urządzenia wyświetla się lista dostępnych urządzeń, z którymi gracz ma możliwość się połączyć. 
+```java
+<ListView
+        android:id="@+id/foundDevicesListView"
+        android:layout_width="224dp"
+        android:layout_height="304dp"
+        android:layout_marginBottom="60dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginTop="8dp"
+        android:choiceMode="singleChoice"
+        android:clickable="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.63" />
+```
