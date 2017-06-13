@@ -1,6 +1,6 @@
 # Implementacja reklam
 
-![Dodawanie google play services](https://github.com/sm4rtie/Gierka/tree/mart/app/src/main/res/drawable/alfabet1_tak.png)
+![](https://github.com/sm4rtie/Gierka/raw/mart/app/src/main/res/drawable/screen_wiki1.PNG "Dodawanie google play services")
 
 Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jest za uzyskanie permission - przyzwolenia na dostęp do usług sieciowych.
 ```
