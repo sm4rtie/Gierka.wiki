@@ -6,4 +6,5 @@ Po rozpoczęciu gry i uzyskaniu połączenia pomiędzy dwoma graczami jeden z u�
 
 ## bluetooth_setup activity
 
+
 ## bluetooth_discovery activity
