@@ -1,4 +1,7 @@
-    
+# Implementacja reklam
+
+![Dodawanie google play services](https://github.com/sm4rtie/Gierka/tree/mart/app/src/main/res/drawable/alfabet1_tak.png)
+
 ```
 <uses-permission android:name="android.permission.INTERNET"/>
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
