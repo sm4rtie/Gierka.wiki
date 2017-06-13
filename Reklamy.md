@@ -21,7 +21,7 @@ Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jes
 # Banner
 Wyświetlanie małego paska z reklamą.
 ## Activity
-
+Activity odpowiedzialne jest za wygląd ogólny interfejsu. Zadeklarowane tutaj s
 ```
     <com.google.android.gms.ads.AdView
         android:id="@+id/adView"
