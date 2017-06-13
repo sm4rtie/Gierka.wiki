@@ -1,8 +1,35 @@
 # generateQuestion
-czo to 
-fragment kodu
+czo to
+
+```java
+public String generateQuestion(){
+        setImgs(context.getResources().obtainTypedArray(R.array.alfabet));
+        Random rand = new Random();
+        //losujemy obrazek
+        int rndInt = rand.nextInt(getImgs().length()-1);
+        setResID(getImgs().getResourceId(rndInt, 0));
+        String name = context.getResources().getResourceName(getResID());
+        setAnswer(modifyAnsw(name));
+        return getAnswer();
+    }
+```
 
 # modifyAnsw
 czo to 
-fragment kodu
 
+```java
+    public String modifyAnsw(String line){
+        String pattern = "\\_(\\w*)";
+        Pattern r = Pattern.compile(pattern);
+        Matcher m = r.matcher(line);
+        String answ = null;
+        if (m.find( )) {
+            System.out.println("Found value: " + m.group(1) );
+            answ = (m.group(1)).replace("_", " ");
+            //answ = m.group(1);
+        }else {
+            System.out.println("NO MATCH");
+        }
+        return answ;
+    }
+```
