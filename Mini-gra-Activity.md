@@ -1,5 +1,5 @@
 # Co zawiera Activity
-Na samym początku klasy znajdują się zadeklarowane elementy interfejsu wymagane do działania aplikacji takie jak przycisk główny, textview z opcją wyśrodkowania odpowiedzialny za wyświetlanie wyniku, licznika czasu oraz informacji o poprawnie bądź źle wykonanej łamigłówce.
+Na samym początku klasy znajdują się zadeklarowane elementy interfejsu wymagane do działania aplikacji takie jak przycisk główny, textview z opcją wyśrodkowania, odpowiedzialny za wyświetlanie wyniku, licznika czasu oraz informacji o poprawnie bądź źle wykonanej łamigłówce.
 ```java
 gameBtn4 = (Button) findViewById(R.id.gameBtn4);
 countdownTxt = (TextView) findViewById(R.id.countdownTxt);
