@@ -3,3 +3,7 @@ Bluetooth jest jedną z najważniejszych opcji w grze. Tak na prawdę z perspekt
 
 ## Opis działania
 Po rozpoczęciu gry i uzyskaniu połączenia pomiędzy dwoma graczami jeden z użytkowników staje się hostem, natomiast drugi klientem. Drugi użytkownik wysyła zapytanie do serwera. Po wylosowaniu początkowego activity, informacje wysyłane są od hosta do klienta. Istnieje możliwość wystąpienia opóźnień lecz są one nieznaczne. Po każdej rozegranej turze na zakończenie potyczki wyświetlany jest ekran podsumowania, który zawiera informacje o zdobytych punktach oraz kto zdobył ich największą ilość.
+
+## bluetooth_setup activity
+
+## bluetooth_discovery activity
