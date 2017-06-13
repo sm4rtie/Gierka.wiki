@@ -17,7 +17,7 @@ public String generateQuestion(){
 ```
 
 ## modifyAnsw
-czo to 
+Z kolei metoda modifyAnsw wykorzystuje wyrażenia regularne, czyli regexy. 
 
 ```java
     public String modifyAnsw(String line){
