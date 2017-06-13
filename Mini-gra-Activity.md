@@ -1,8 +1,57 @@
 # Co zawiera Activity
 czyli elementy jakie som
-
+```java
+gameBtn4 = (Button) findViewById(R.id.gameBtn4);
+        countdownTxt = (TextView) findViewById(R.id.countdownTxt);
+        countdownTxt.setGravity(Gravity.CENTER);
+        anscheckTxt = (TextView) findViewById(R.id.anscheckTxt);
+        anscheckTxt.setGravity(Gravity.CENTER);
+        gameImage = (ImageView) findViewById(R.id.gameImg4);
+        scoreLabel = (TextView) findViewById(R.id.scoreLabel);
+        scoreLabel.setText("Score : " + point);
+        mAdView = (AdView) findViewById(R.id.adView);
+        AdRequest adRequest = new AdRequest.Builder().build();
+        mAdView.loadAd(adRequest);
+        setScreen();
+```
 # checkAnsw
+
+```java
+public int checkAnsw(){
+        if(answer.equalsIgnoreCase("tak")){
+            res.setPoint(point+1);
+            point += 1;
+            scoreLabel.setText("Score : " + point);
+            anscheckTxt.setText("Punkt!");
+            gp = new GamePicker().getRandGame();
+            openActivity(gp);
+        } else {
+            anscheckTxt.setText("Źle!");
+            res.setPoint(point-1);
+            point -= 1;
+            scoreLabel.setText("Score : " + point);
+            if(tura>6){
+                gp = new GamePicker().getRandGame();
+                openActivity(gp);
+            }
+            else {
+                setScreen();
+                tura++;
+            }
+
+        }
+        BluetoothDev.writeResult(point);
+        return point;
+    }
+```
 
 # startTimer
 
-
+```java
+void startTimer() {
+        cTimer = new CountDownTimer(6000, 1000) {
+            public void onTick(long millisUntilFinished) {
+                countdownTxt.setText(" " + millisUntilFinished / 1000);
+                time = 6000 - millisUntilFinished;
+            }
+```
