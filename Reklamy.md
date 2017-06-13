@@ -19,7 +19,7 @@ Poniżej znajduje się zawartość pliku AndroidManifest. Kod odpowiedzialny jes
     android:theme="@android:style/Theme.Translucent"/>
 ```
 # Banner
-
+Wyświetlanie małego paska z reklamą.
 ## Activity
 
 ```
