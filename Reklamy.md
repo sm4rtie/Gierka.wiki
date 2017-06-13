@@ -1,5 +1,56 @@
+    
+```
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+```
 
+```
+<meta-data android:name="com.google.android.gms.version"
+    android:value="@integer/google_play_services_version"/>
+```
 
+```
+<activity android:name="com.google.android.gms.ads.AdActivity"
+    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+    android:theme="@android:style/Theme.Translucent"/>
+```
 # Banner
 
+### Activity
+
+```
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginTop="-134dp"
+        app:adSize="BANNER"
+        app:adUnitId="ca-app-pub-3940256099942544/6300978111"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gameImg"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/gameBtn4"></com.google.android.gms.ads.AdView>
+```
+### klasa
+
+```java
+mAdView = (AdView) findViewById(R.id.adView);
+AdRequest adRequest = new AdRequest.Builder().build();
+mAdView.loadAd(adRequest);
+```
+
 # Interstitial
+
+```java
+        interstitial = new InterstitialAd((this));
+        interstitial.setAdUnitId("ca-app-pub-0664570763252260/3326342124");
+        AdRequest adRequest = new AdRequest.Builder().build();
+        interstitial.loadAd(adRequest);
+        interstitial.setAdListener(new AdListener() {
+            @Override
+            public void onAdLoaded() {
+                displayInterstital();
+            }
+        });
+```
