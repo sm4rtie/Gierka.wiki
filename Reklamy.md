@@ -46,7 +46,7 @@ mAdView.loadAd(adRequest);
 ```
 
 # Interstitial
-
+W klasie Result znajduje się kod odpowiedzialny za wyświetlanie dużej reklamy. setAdUnitId w nawiasie posiada zapisane id przykładowej reklamy pobieranej z internetu.
 ```java
         interstitial = new InterstitialAd((this));
         interstitial.setAdUnitId("ca-app-pub-0664570763252260/3326342124");
