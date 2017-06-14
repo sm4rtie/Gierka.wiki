@@ -41,6 +41,7 @@ Activity odpowiedzialne jest za wygląd ogólny interfejsu. Zadeklarowana jest t
         android:layout_marginBottom="8dp"
         app:layout_constraintBottom_toTopOf="@+id/gameBtn4"></com.google.android.gms.ads.AdView>
 ```
+![](https://github.com/sm4rtie/Gierka/blob/mart/18983176_1432958163429992_517843760_n.png)
 ## Deklaracja activity w klasie
 Deklaracja activity w każdej z klas służy do zainicjowania banneru.
 ```java
@@ -63,3 +64,4 @@ W klasie Result znajduje się kod odpowiedzialny za wyświetlanie dużej reklamy
             }
         });
 ```
+![](https://github.com/sm4rtie/Gierka/blob/mart/ad.png)
