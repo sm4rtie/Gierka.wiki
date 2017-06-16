@@ -1,1 +1,1 @@
-# Moduł bluetooth
+# Bluetooth
