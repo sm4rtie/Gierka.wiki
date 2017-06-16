@@ -2,7 +2,7 @@
 Bluetooth jest jedną z najważniejszych opcji w grze. Tak na prawdę z perspektywy gameplayu najistotniejszą. Pozwala na rozgrywkę multiplayer z innymi graczami. RandomLogic istotnie oparta jest głównie na rozgrywce wieloosobowej. Dlatego zaimplementowanie funkcji sieciowych przy użyciu modułu bluetooth było wyzwaniem, ale również głównym celem podczas tworzenia gry.
 ## Profile bluetooth
 Istotnym zagadnieniem w standardzie Bluetooth są profile. Są to ogólne wymagania stawiane oprogramowaniu, umożliwiające realizację różnego typu usług telekomunikacyjnych. Zatem profile służą zapewnieniu kompatybilności między aplikacjami oraz urządzeniami Bluetooth pochodzącymi od różnych producentów.
-### Ogólny profil dostępu GAP (Generic Access Profile)
+### 1. Ogólny profil dostępu GAP (Generic Access Profile)
 Podstawowy profil dostępu wprowadza definicje, zalecenia i wspólne wymagania dotyczące podstawowych trybów pracy i procedur dostępu. Określa on zachowanie urządzenia w stanie oczekiwania i połączenia, które umożliwia zestawienie połączenia pomiędzy urządzeniami Bluetooth, analizę stanu otoczenia i zapewnia odpowiednią poufność.
 ### Profil aplikacji wykrywania usług SDAP (Service Discovery Application Profile)
 Profil ten umożliwia identyfikację usług realizowanych w innych urządzeniach oraz ściągnięcie dostępnych informacji dotyczących tych usług.
